@@ -33,10 +33,6 @@ I am a hands-on builder passionate about turning raw data into structured wareho
 
 ---
 
-### 📊 GitHub Activity
-
-![Raju's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rajub397&show_icons=true&theme=transparent&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rajub397&layout=compact&theme=transparent&hide_border=true)
 
 ---
 
