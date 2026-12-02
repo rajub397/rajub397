@@ -18,6 +18,7 @@ I am a hands-on builder passionate about turning raw data into structured wareho
 | **Used Vehicle & Two-Wheeler Valuation Engine** | End-to-end tabular regression pipeline with automated feature engineering, hyperparameter tuning, RMSE evaluation, and CLI/REST inference. | `Python`, `XGBoost`, `Scikit-Learn`, `Pandas` | [View Repo](https://github.com/rajub397/Used-vehicle-valuation-engine) |
 | **IPL Cricket Score Forecasting Engine** | First-innings score prediction pipeline leveraging match-state feature engineering, ensemble regression, and reproducible training scripts. | `Python`, `Random Forest`, `XGBoost`, `NumPy` | [View Repo](https://github.com/rajub397/cricket-score-forecasting-engine) |
 | **Guarded Text-to-SQL Warehouse Agent** | Natural-language-to-SQL retail Star Schema analytical agent protected by AST/regex read-only guardrails and automated GitHub Actions CI. | `Python`, `SQL`, `Star Schema`, `SQLGlot`, `Pytest` | [View Repo](https://github.com/rajub397/text-to-sql-warehouse-agent) |
+| **Hybrid-RAG Technical Documentation Assistant** | Deterministic document QA engine combining Okapi BM25 lexical scoring and n-gram TF-IDF cosine similarity via Reciprocal Rank Fusion (RRF), backed by citation grounding and out-of-domain abstention guardrails. | `Python`, `Scikit-Learn`, `BM25`, `RRF`, `RAG`, `Pytest` | [View Repo](https://github.com/rajub397/hybrid-rag-doc-assistant) |
 
 ---
 
