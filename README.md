@@ -30,7 +30,7 @@ I am a hands-on builder passionate about turning raw data into structured wareho
 * **Databases & Data Warehousing:** MySQL, Star Schema Design, Slowly Changing Dimensions (SCD Type 1/2), ETL/ELT Pipelines, Window Functions & CTEs, PySpark, Parquet, Medallion Architecture
 * **Machine Learning & Deep Learning:** Scikit-Learn, XGBoost, TensorFlow, Feature Engineering, Regression, Unsupervised Anomaly Detection (Isolation Forest, DBSCAN)
 * **Generative AI & Agents:** Retrieval-Augmented Generation (Hybrid RAG), Text-to-SQL Agents, Prompt Engineering, LLM Workflows
-* **Tools & Environments:** Git, GitHub, Google Colab, REST APIs
+* **Tools & Environments:** Git, GitHub, Google Colab, REST APIs, Pytest, GitHub Actions CI
 
 ---
 
