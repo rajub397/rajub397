@@ -14,6 +14,7 @@ I am a hands-on builder passionate about turning raw data into structured wareho
 
 | Project | What It Does | Core Stack | Repository |
 | :--- | :--- | :--- | :--- |
+| **PySpark Medallion Retail ETL Pipeline** | Three-tier batch ETL pipeline (`Bronze → Silver → Gold`) with explicit `StructType` schema enforcement, Spark Window deduplication, `order_date`-partitioned Parquet, automated `QualityReport` gates, and GitHub Actions CI (500k-row benchmark: 2.23x storage reduction, 10,090 rows/sec). | `PySpark 3.5`, `Parquet`, `ETL`, `Data Quality`, `Pytest`, `GitHub Actions` | [View Repo](https://github.com/rajub397/pyspark-medallion-etl-pipeline) |
 | **Enterprise DW Star Schema (SCD Type 2)** | Dimensional data warehouse modeling with Slowly Changing Dimensions Type 2 historical tracking and analytical SQL transformations. | `MySQL`, `SQL`, `Data Modeling`, `ETL` | [View Repo](https://github.com/rajub397/enterprise-dw-star-schema-scd2) |
 | **Personal Expense & Transaction Anomaly Detector** | Unsupervised anomaly detection pipeline using Isolation Forest (`n_estimators=150`) and behavioral features across 1,236 transactions (97.30% F1-Score), backed by modular `src/` packages and Pytest CI. | `Python`, `Scikit-Learn`, `Isolation Forest`, `Pandas`, `Pytest` | [View Repo](https://github.com/rajub397/expense-anomaly-detector) |
 | **IPL Cricket Score Forecasting Engine** | Leakage-free first-innings score prediction pipeline using match-grouped `GroupShuffleSplit` across 6,000 ball-by-ball records (300 matches), `ColumnTransformer` preprocessing, and `joblib` inference (MAE: 17.60 runs). | `Python`, `Scikit-Learn`, `Random Forest`, `Pandas`, `NumPy` | [View Repo](https://github.com/rajub397/cricket-score-forecasting-engine) |
@@ -26,7 +27,7 @@ I am a hands-on builder passionate about turning raw data into structured wareho
 
 * **Languages & Core CS:** Python, SQL, C, Java, Data Structures & Algorithms
 * **Data Analysis & Visualization:** Pandas, NumPy, Matplotlib, Seaborn, Microsoft Excel, Google Sheets
-* **Databases & Data Warehousing:** MySQL, Star Schema Design, Slowly Changing Dimensions (SCD Type 1/2), ETL/ELT Pipelines, Window Functions & CTEs
+* **Databases & Data Warehousing:** MySQL, Star Schema Design, Slowly Changing Dimensions (SCD Type 1/2), ETL/ELT Pipelines, Window Functions & CTEs, PySpark, Parquet, Medallion Architecture
 * **Machine Learning & Deep Learning:** Scikit-Learn, XGBoost, TensorFlow, Feature Engineering, Regression, Unsupervised Anomaly Detection (Isolation Forest, DBSCAN)
 * **Generative AI & Agents:** Retrieval-Augmented Generation (Hybrid RAG), Text-to-SQL Agents, Prompt Engineering, LLM Workflows
 * **Tools & Environments:** Git, GitHub, Google Colab, REST APIs
